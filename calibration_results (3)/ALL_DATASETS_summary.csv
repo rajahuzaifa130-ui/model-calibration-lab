@@ -1,0 +1,17 @@
+Dataset,Target,Class 1,Rows,Model,Accuracy %,ECE before,ECE Platt,ECE Isotonic,Best method,Best ECE improvement %
+Heart Attack Data Set (1).csv,target,1,303,Naive Bayes,85.2,0.1114,0.1206,0.1079,Isotonic,3.1
+Heart Attack Data Set (1).csv,target,1,303,Random Forest,88.5,0.1147,0.1205,0.0866,Isotonic,24.5
+Cancer_Data (1).csv,diagnosis,M,569,Naive Bayes,93.0,0.0594,0.0476,0.0197,Isotonic,66.8
+Cancer_Data (1).csv,diagnosis,M,569,Random Forest,98.2,0.0683,0.0407,0.0464,Platt scaling,40.5
+spambase_csv (1).csv,class,1,4601,Naive Bayes,82.4,0.1751,0.0204,0.0138,Isotonic,92.1
+spambase_csv (1).csv,class,1,4601,Random Forest,94.2,0.0466,0.027,0.0205,Isotonic,55.9
+loan_data (1).csv,previous_loan_defaults_on_file,Yes,20000,Naive Bayes,57.4,0.1173,0.0781,0.023,Isotonic,80.4
+loan_data (1).csv,previous_loan_defaults_on_file,Yes,20000,Random Forest,72.7,0.0246,0.0261,0.0103,Isotonic,58.3
+mushrooms (1).csv,class,p,8124,Naive Bayes,94.3,0.0542,0.0178,0.0025,Isotonic,95.4
+mushrooms (1).csv,class,p,8124,Random Forest,100.0,0.0004,0.0,0.0,Platt scaling,98.5
+hearing_test (1).csv,test_result,1,5000,Naive Bayes,91.7,0.0394,0.0213,0.0248,Platt scaling,45.8
+hearing_test (1).csv,test_result,1,5000,Random Forest,88.7,0.0588,0.0245,0.028,Platt scaling,58.3
+CBC Patient Dataset (1).csv,CBC Result,Abnormal,596,Naive Bayes,82.5,0.1546,0.1277,0.0572,Isotonic,63.0
+CBC Patient Dataset (1).csv,CBC Result,Abnormal,596,Random Forest,96.7,0.1028,0.0388,0.0198,Isotonic,80.7
+heart_failure_clinical_records_dataset.csv,DEATH_EVENT,1,299,Naive Bayes,81.7,0.1626,0.1128,0.1579,Platt scaling,30.6
+heart_failure_clinical_records_dataset.csv,DEATH_EVENT,1,299,Random Forest,90.0,0.0972,0.1129,0.1153,Uncalibrated,0.0

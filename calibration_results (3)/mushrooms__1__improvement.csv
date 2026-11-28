@@ -1,0 +1,5 @@
+Model,Method,ECE improvement %,Brier improvement %,LogLoss improvement %
+Naive Bayes,Platt scaling,67.17,72.92,84.17
+Naive Bayes,Isotonic,95.42,93.99,94.65
+Random Forest,Platt scaling,98.53,99.94,98.54
+Random Forest,Isotonic,97.71,98.53,97.72

@@ -1,0 +1,7 @@
+Model,Method,Brier,LogLoss,ECE,AUC,Accuracy
+Naive Bayes,Uncalibrated,0.251,0.7327,0.1173,0.6399,0.574
+Naive Bayes,Platt scaling,0.2424,0.6844,0.0781,0.6399,0.61
+Naive Bayes,Isotonic,0.2345,0.6612,0.023,0.6403,0.6092
+Random Forest,Uncalibrated,0.1693,0.4896,0.0246,0.7934,0.7272
+Random Forest,Platt scaling,0.1694,0.4892,0.0261,0.7934,0.7272
+Random Forest,Isotonic,0.1686,0.4837,0.0103,0.7912,0.7315

@@ -1,0 +1,5 @@
+Model,Method,Brier impr %,LogLoss impr %,ECE impr %
+Gaussian Naive Bayes,Platt scaling,27.56,55.22,42.64
+Gaussian Naive Bayes,Isotonic,24.43,58.13,26.33
+Random Forest,Platt scaling,-2.75,7.84,9.76
+Random Forest,Isotonic,-2.87,10.16,50.23
